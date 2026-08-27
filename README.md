@@ -12,4 +12,4 @@ A small `greet.py` script with a single helper function, `greeting()`, that retu
 python3 greet.py
 ```
 
-This will simply recieve the default name and print a greeting to the console.
+This will simply receive the default name and print a greeting to the console.
